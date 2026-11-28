@@ -1,8 +1,8 @@
 Package: bobsh
-Version: 1.0
+Version: 1.1
 Architecture: amd64
 Maintainer: BoB <bob@bobos.invalid>
-Installed-Size: 12456
+Installed-Size: 12464
 Depends: bash, python3
 Recommends: gcc
 Suggests: elinks, tcc
@@ -15,8 +15,8 @@ Description: BoBSH - BoB's shell (bash with BoB)
  against BoB), draw and view (pixel art), roll, usage, sysinfo, and ask/askc
  (talk to BoB through an AI service of your choice).
  Start it with: bobsh    Make it your shell: chsh -s /usr/bin/bobsh
-Filename: pool/main/bobsh_1.0_amd64.deb
-Size: 1010182
-MD5sum: 3b994e8b4b95760022bdc1d00ef3bb2c
-SHA256: 8adbef2b2e737432fbace69030188f92175445e0d8f9fb931e73ae3b616ed394
+Filename: pool/main/bobsh_1.1_amd64.deb
+Size: 1012108
+MD5sum: 3b62fc7acb48b1111253e5c538ffaa74
+SHA256: 4c6e9ba0c44cf9438ed88071e8af9f1da4520b84d9e2e5a44b01362cdb953ffd
 
