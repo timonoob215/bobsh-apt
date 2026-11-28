@@ -1,0 +1,14 @@
+Origin: BoBSH
+Label: BoBSH
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: BoBSH packages
+Date: Sat, 28 Nov 2026 12:30:33 +0000
+MD5Sum:
+ 945d3151211f402e0bbc4ff922e69089 796 main/binary-amd64/Packages
+ 907f148275a58e290f595f483f3cd39e 544 main/binary-amd64/Packages.gz
+SHA256:
+ 62ace0bda4cfe69fb5d741cff0c17c081bc15d6cf4c30fb1d8dca910b4b83db2 796 main/binary-amd64/Packages
+ 9ba83589939aade130c44d7d4431e6c1d4cca9e953372d6b20a33cd04643f1b8 544 main/binary-amd64/Packages.gz
