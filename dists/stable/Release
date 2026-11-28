@@ -5,10 +5,10 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: BoBSH packages
-Date: Sat, 28 Nov 2026 12:30:33 +0000
+Date: Sat, 28 Nov 2026 12:33:06 +0000
 MD5Sum:
- 945d3151211f402e0bbc4ff922e69089 796 main/binary-amd64/Packages
- 907f148275a58e290f595f483f3cd39e 544 main/binary-amd64/Packages.gz
+ 8825d1cf0f7f3dec9a9566e3d0c98da6 796 main/binary-amd64/Packages
+ 4d749978ed34b1d6633ebfb52e386f23 542 main/binary-amd64/Packages.gz
 SHA256:
- 62ace0bda4cfe69fb5d741cff0c17c081bc15d6cf4c30fb1d8dca910b4b83db2 796 main/binary-amd64/Packages
- 9ba83589939aade130c44d7d4431e6c1d4cca9e953372d6b20a33cd04643f1b8 544 main/binary-amd64/Packages.gz
+ 3fee3231ed5fee0e705a7c0709f7333de6762408cebdca3b618add7a2ff38ccb 796 main/binary-amd64/Packages
+ b88c3bc9353f55703791fe0d4e1d930bdd6b5fbf2c45deb3392e505ed4992562 542 main/binary-amd64/Packages.gz

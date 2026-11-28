@@ -16,7 +16,7 @@ Description: BoBSH - BoB's shell (bash with BoB)
  (talk to BoB through an AI service of your choice).
  Start it with: bobsh    Make it your shell: chsh -s /usr/bin/bobsh
 Filename: pool/main/bobsh_1.0_amd64.deb
-Size: 1010136
-MD5sum: ccf4e7e5b3b35d62f9198b226a22c9de
-SHA256: 5b16e13c7620fcac5905ee8be2305d043baf02b5204d606e0ccf927896b2a8b9
+Size: 1010182
+MD5sum: 3b994e8b4b95760022bdc1d00ef3bb2c
+SHA256: 8adbef2b2e737432fbace69030188f92175445e0d8f9fb931e73ae3b616ed394
 

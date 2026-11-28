@@ -3,14 +3,12 @@
 <body style="font-family:sans-serif;max-width:46em;margin:2em auto">
 <h1>BoBSH</h1>
 <p>BoB's shell: bash with BoB, his games, an editor, pixel art and an AI helper.</p>
-<p>Install it on Ubuntu, Linux Mint, Debian (any computer with apt) (copy the 3 lines into a terminal):</p>
+<p>Install it on Ubuntu, Linux Mint, Debian (any computer with apt) (copy this line into a terminal):</p>
 <pre id="cmd"></pre>
 <p>Then start it with: <code>bobsh</code>  (make it your shell: <code>chsh -s /usr/bin/bobsh</code>)</p>
 <script>
 var u = location.href.replace(/index\.html$/, "").replace(/\/?$/, "");
 document.getElementById("cmd").textContent =
- 'echo "deb [trusted=yes] ' + u + ' stable main" | sudo tee /etc/apt/sources.list.d/bobsh.list\n' +
- 'sudo apt update\n' +
- 'sudo apt install bobsh';
+ 'curl -fsSL ' + u + '/install.sh | sudo sh';
 </script>
 </body></html>
